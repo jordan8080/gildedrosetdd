@@ -1,0 +1,69 @@
+{
+  "inventory" : [ {
+    "category" : "GenericItem",
+    "quality" : 29,
+    "name" : "Generic Item 1",
+    "basePrice" : 20,
+    "sellIn" : 20,
+    "attributes" : [ "Generic +1", "Saleable" ]
+  }, {
+    "category" : "GenericItem",
+    "quality" : 50,
+    "name" : "Generic Item 2",
+    "basePrice" : 15,
+    "sellIn" : 27,
+    "attributes" : [ ]
+  }, {
+    "category" : "GenericItem",
+    "quality" : 50,
+    "name" : "Generic Item 3",
+    "basePrice" : 5,
+    "sellIn" : 19,
+    "attributes" : [ ]
+  }, {
+    "sellIn" : 20,
+    "attributes" : [ ],
+    "category" : "AgedItem",
+    "quality" : 33,
+    "name" : "Aged Brie 1",
+    "basePrice" : 10
+    }, {
+    "sellIn" : 20,
+    "attributes" : [ ],
+    "category" : "AgedItem",
+    "quality" : 50,
+    "name" : "Aged Brie 2",
+    "basePrice" : 12
+  }, {
+    "sellIn" : 49,
+    "attributes" : [ ],
+    "category" : "EventItem",
+    "quality" : 21,
+    "name" : "Backstage passes 3",
+    "basePrice" : 35
+  }, {
+    "category" : "EventItem",
+    "quality" : 22,
+    "name" : "Backstage passes 4",
+    "basePrice" : 40,
+    "sellIn" : 9,
+    "attributes" : [ ]
+  }, {
+    "attributes" : [ ],
+    "category" : "ConjuredItem",
+    "quality" : 6,
+    "name" : "Conjured Item 2",
+    "basePrice" : 60,
+    "sellIn" : 7
+  }, {
+    "attributes" : [ ],
+    "category" : "ConjuredItem",
+    "quality" : 6,
+    "name" : "Conjured Item 3",
+    "basePrice" : 70,
+    "sellIn" : 7
+  }, {
+    "name" : "Ancient Relic",
+    "category" : "RelicItem"
+  } ]
+}
